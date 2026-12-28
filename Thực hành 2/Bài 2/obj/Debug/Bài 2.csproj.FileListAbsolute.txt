@@ -1,0 +1,7 @@
+F:\Users\LENOVO\source\repos\Thực hành LTDT C#\Thực hành 2\Bài 2\bin\Debug\Bài 2.exe.config
+F:\Users\LENOVO\source\repos\Thực hành LTDT C#\Thực hành 2\Bài 2\bin\Debug\Bài 2.exe
+F:\Users\LENOVO\source\repos\Thực hành LTDT C#\Thực hành 2\Bài 2\bin\Debug\Bài 2.pdb
+F:\Users\LENOVO\source\repos\Thực hành LTDT C#\Thực hành 2\Bài 2\obj\Debug\Bài 2.csproj.AssemblyReference.cache
+F:\Users\LENOVO\source\repos\Thực hành LTDT C#\Thực hành 2\Bài 2\obj\Debug\Bài 2.csproj.CoreCompileInputs.cache
+F:\Users\LENOVO\source\repos\Thực hành LTDT C#\Thực hành 2\Bài 2\obj\Debug\Bài 2.exe
+F:\Users\LENOVO\source\repos\Thực hành LTDT C#\Thực hành 2\Bài 2\obj\Debug\Bài 2.pdb
